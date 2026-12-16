@@ -1,6 +1,6 @@
 # Nexus AI Official Modules & Skills Catalog
 
-Репозиторий официальных модов и модульных скиллов Nexus (`SKILL.md`, `https://github.com/kf4019165-bot/nexsus_ai`), совместимый с `PINNED_GITHUB_REPO` в `nexus_app/mod_router.py`.
+Репозиторий официальных модов и модульных скиллов Nexus (`SKILL.md`, `https://github.com/kf4019165-bot/nexsus`), совместимый с `PINNED_GITHUB_REPO` в `nexus_app/mod_router.py`.
 
 ## Структура каталога
 - `manifest.json` — индекс для `_fetch_remote_manifest()` и каталога в клиенте.

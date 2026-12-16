@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "base_raw_url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus_ai/main/nexus_mods_repo",
-  "manifest_url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus_ai/main/nexus_mods_repo/modules_manifest.json",
+  "base_raw_url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo",
+  "manifest_url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/modules_manifest.json",
   "modules": [
     {
       "id": "blender_mcp",
@@ -11,7 +11,7 @@
       "files": [
         {
           "path": "mods/blender_mcp/SKILL.md",
-          "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus_ai/main/nexus_mods_repo/mods/blender_mcp/SKILL.md",
+          "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/mods/blender_mcp/SKILL.md",
           "sha256": "260474095ed3e62b4388ae377e2ec25dd40f84b073d13aae89adf49c6bd13954"
         }
       ]
@@ -24,7 +24,7 @@
       "files": [
         {
           "path": "mods/blender_mcp_mod.py",
-          "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus_ai/main/nexus_mods_repo/mods/blender_mcp_mod.py",
+          "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/mods/blender_mcp_mod.py",
           "sha256": "cdc3942638d910f94a3894ffe036fc664eda3e62d5140ec6a5369e920eac16de"
         }
       ]
@@ -37,7 +37,7 @@
       "files": [
         {
           "path": "mods/computer_vision_mod.py",
-          "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus_ai/main/nexus_mods_repo/mods/computer_vision_mod.py",
+          "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/mods/computer_vision_mod.py",
           "sha256": "86e299dea99246a780d756c7f0e5db19eb61e9fdfc8760809ff9f7527a7c620a"
         }
       ]
@@ -50,7 +50,7 @@
       "files": [
         {
           "path": "mods/engineering_calc_mod.py",
-          "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus_ai/main/nexus_mods_repo/mods/engineering_calc_mod.py",
+          "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/mods/engineering_calc_mod.py",
           "sha256": "ed9ddff0b642f5016829507e19c1742c5a5c9bf93daca11cf9133187a62d2ecb"
         }
       ]
@@ -63,7 +63,7 @@
       "files": [
         {
           "path": "mods/notes_briefing/SKILL.md",
-          "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus_ai/main/nexus_mods_repo/mods/notes_briefing/SKILL.md",
+          "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/mods/notes_briefing/SKILL.md",
           "sha256": "9b914b001ed82a30be022b75308cdc12bf48b6eee980f56ab12b29dc7e8c4f93"
         }
       ]
@@ -76,7 +76,7 @@
       "files": [
         {
           "path": "mods/quick_sysinfo/SKILL.md",
-          "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus_ai/main/nexus_mods_repo/mods/quick_sysinfo/SKILL.md",
+          "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/mods/quick_sysinfo/SKILL.md",
           "sha256": "94ed717cc316eb8c476600b263160daf49a435aafee0380f2bbb6616363e50ce"
         }
       ]
@@ -89,7 +89,7 @@
       "files": [
         {
           "path": "mods/smart_home_mod.py",
-          "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus_ai/main/nexus_mods_repo/mods/smart_home_mod.py",
+          "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/mods/smart_home_mod.py",
           "sha256": "66b899abcbc2119e2c8ce04a97b42a7dc7d16d353e2f06879fd03e2bcace37a9"
         }
       ]
@@ -102,7 +102,7 @@
       "files": [
         {
           "path": "mods/system_cli_mod.py",
-          "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus_ai/main/nexus_mods_repo/mods/system_cli_mod.py",
+          "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/mods/system_cli_mod.py",
           "sha256": "20df949139cc55f05a590a13fdb938352a869e423eaac51f035197df6215e6c9"
         }
       ]
@@ -115,7 +115,7 @@
       "files": [
         {
           "path": "mods/windows_pc_mod.py",
-          "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus_ai/main/nexus_mods_repo/mods/windows_pc_mod.py",
+          "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/mods/windows_pc_mod.py",
           "sha256": "8d0063b8403b627b270c6553138df6c122cfcdd6a25c230c16bdb1a8d88da7c9"
         }
       ]
