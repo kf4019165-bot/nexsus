@@ -14,46 +14,50 @@
           "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/mods/blender_mcp/SKILL.md",
           "sha256": "260474095ed3e62b4388ae377e2ec25dd40f84b073d13aae89adf49c6bd13954"
         }
-      ]
+      ],
+      "runtime_id": "blender_mcp"
     },
     {
       "id": "blender_mcp_mod",
-      "name": "Blender MCP (Модуль)",
-      "version": "1.0.0",
-      "description": "Интеграция с Blender для генерации и рендера 3D-сцен.",
+      "name": "Проверка 3D-редактора",
+      "version": "5.1.0",
+      "description": "Проверяет доступность установленного редактора.",
       "files": [
         {
           "path": "mods/blender_mcp_mod.py",
           "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/mods/blender_mcp_mod.py",
-          "sha256": "cdc3942638d910f94a3894ffe036fc664eda3e62d5140ec6a5369e920eac16de"
+          "sha256": "1e32714b935e266884d2758bea2cdf50044ba21198f1fb6a6cf4f752f169a1b0"
         }
-      ]
+      ],
+      "runtime_id": "blender_check"
     },
     {
       "id": "computer_vision_mod",
-      "name": "Машинное зрение (Экран)",
-      "version": "1.0.0",
-      "description": "Скриншоты экрана, выделение контуров OpenCV и Vision-анализ.",
+      "name": "Проверка снимка",
+      "version": "5.1.0",
+      "description": "Размеры и контраст прикреплённого изображения, локально.",
       "files": [
         {
           "path": "mods/computer_vision_mod.py",
           "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/mods/computer_vision_mod.py",
-          "sha256": "86e299dea99246a780d756c7f0e5db19eb61e9fdfc8760809ff9f7527a7c620a"
+          "sha256": "8e1eb96b59a59b86f74e3e69f6963aa56334f65ccb36183631abd93ce2720b4f"
         }
-      ]
+      ],
+      "runtime_id": "computer_vision"
     },
     {
       "id": "engineering_calc_mod",
       "name": "Инженерный калькулятор",
-      "version": "1.0.0",
-      "description": "Точные математические и инженерные расчёты на Python (AST).",
+      "version": "5.1.0",
+      "description": "Точные математические и инженерные расчёты по формулам и переменным на Python (тригонометрия, степени, корни, логарифмы) без ошибок устного счёта.",
       "files": [
         {
           "path": "mods/engineering_calc_mod.py",
           "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/mods/engineering_calc_mod.py",
-          "sha256": "ed9ddff0b642f5016829507e19c1742c5a5c9bf93daca11cf9133187a62d2ecb"
+          "sha256": "7f7dfd56dd98c3548c974d12489f6ccbe01660d13afa67ac2d6bddb85f9bad9f"
         }
-      ]
+      ],
+      "runtime_id": "engineering_calc"
     },
     {
       "id": "notes_briefing",
@@ -66,7 +70,8 @@
           "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/mods/notes_briefing/SKILL.md",
           "sha256": "9b914b001ed82a30be022b75308cdc12bf48b6eee980f56ab12b29dc7e8c4f93"
         }
-      ]
+      ],
+      "runtime_id": "notes_briefing"
     },
     {
       "id": "quick_sysinfo",
@@ -79,46 +84,64 @@
           "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/mods/quick_sysinfo/SKILL.md",
           "sha256": "94ed717cc316eb8c476600b263160daf49a435aafee0380f2bbb6616363e50ce"
         }
-      ]
+      ],
+      "runtime_id": "quick_sysinfo"
     },
     {
       "id": "smart_home_mod",
-      "name": "Умный дом",
-      "version": "1.0.0",
-      "description": "Управление устройствами умного дома и локальными сценариями.",
+      "name": "Умный дом · демо",
+      "version": "5.1.0",
+      "description": "Состояние виртуальных устройств. Реальные устройства не подключены.",
       "files": [
         {
           "path": "mods/smart_home_mod.py",
           "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/mods/smart_home_mod.py",
-          "sha256": "66b899abcbc2119e2c8ce04a97b42a7dc7d16d353e2f06879fd03e2bcace37a9"
+          "sha256": "8fb50cf809247d4e9796bce79a70e530f3e8049af294d882a01887dc9f0561f4"
         }
-      ]
+      ],
+      "runtime_id": "smart_home"
     },
     {
       "id": "system_cli_mod",
-      "name": "Системный терминал (CLI)",
-      "version": "1.0.0",
-      "description": "Безопасный запуск консольных утилит и проверка железа (CPU/GPU/RAM).",
+      "name": "Сведения о ПК",
+      "version": "5.1.0",
+      "description": "ОС, архитектура и число логических ядер.",
       "files": [
         {
           "path": "mods/system_cli_mod.py",
           "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/mods/system_cli_mod.py",
-          "sha256": "20df949139cc55f05a590a13fdb938352a869e423eaac51f035197df6215e6c9"
+          "sha256": "f42024acac90580bcb58f9bf68be9cd2725378f21103ddbc7f0e37c32927678d"
         }
-      ]
+      ],
+      "runtime_id": "system_cli"
     },
     {
       "id": "windows_pc_mod",
       "name": "Рабочий стол и файлы ПК",
-      "version": "1.0.0",
-      "description": "Просмотр рабочего стола, поиск программ и организация файлов.",
+      "version": "5.1.0",
+      "description": "Просмотр рабочего стола, поиск установленных игр и программ, поиск файлов по папкам.",
       "files": [
         {
           "path": "mods/windows_pc_mod.py",
           "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/mods/windows_pc_mod.py",
-          "sha256": "8d0063b8403b627b270c6553138df6c122cfcdd6a25c230c16bdb1a8d88da7c9"
+          "sha256": "f5df83bd344ad9abf23f01c63b1e69325d9cfd9cff56d7d49207f6b52803928b"
         }
-      ]
+      ],
+      "runtime_id": "windows_pc"
+    },
+    {
+      "id": "text_stats_mod",
+      "files": [
+        {
+          "path": "mods/text_stats_mod.py",
+          "sha256": "27d885904ec3014fd691a2c2538c829b68bd0b3d71ab3fb7de1ee19737ff1b36",
+          "url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus/main/nexus_mods_repo/mods/text_stats_mod.py"
+        }
+      ],
+      "name": "Хронометраж текста",
+      "description": "Считает слова и время выступления без отправки текста.",
+      "runtime_id": "text_stats",
+      "version": "5.1.0"
     }
   ]
 }
