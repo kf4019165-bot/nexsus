@@ -14,12 +14,12 @@ DOWNLOADS_DIR = os.path.join(USER_HOME, "Downloads")
 META = {
     "id": "windows_pc",
     "title": "Рабочий стол и файлы ПК",
-    "description": "Просмотр рабочего стола, поиск установленных игр и программ, поиск и перенос файлов по папкам.",
+    "description": "Просмотр рабочего стола, поиск установленных игр и программ, поиск файлов по папкам.",
     "category": "system",
     "app_name": "Windows Explorer / PC",
     "console_type": "Python OS / SQLite Index",
-    "policy": "all_except",
-    "allowed_actions": ["list_desktop", "find_games", "list_programs", "open_program", "search_files", "move_files"],
+    "policy": "allow_only",
+    "allowed_actions": ["list_desktop","find_games","list_programs","search_files"],
     "blocked_actions": ["delete", "hide"],
     "blocked_regex": [r"(?i)\bformat\s+[a-z]:", r"(?i)\brm\s+-rf\b", r"(?i)\bdel\s+/[fqsa]"],
     "supports_self_debug": False,
@@ -42,6 +42,8 @@ def _resolve(raw: str) -> str:
 
 
 def handle(action: str, payload: Dict[str, Any]) -> Dict[str, Any]:
+    if action not in META["allowed_actions"]:
+        return {"status":"blocked"}
     if action in ("list_desktop", "list_directory", "list_files"):
         target = _resolve(str(payload.get("folder") or "desktop"))
         if not os.path.isdir(target):

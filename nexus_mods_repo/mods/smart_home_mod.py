@@ -91,3 +91,11 @@ class SmartHomeMod:
         self._action_log.append(entry)
         self._action_log = self._action_log[-50:]
         return {"status": "ok", "device": dict(dev), "log": entry}
+
+META = dict(id="smart_home",title="Умный дом · демо",description="Состояние виртуальных устройств. Реальные устройства не подключены.",allowed_actions=["list_devices"])
+_demo=SmartHomeMod()
+
+def handle(action,payload):
+    if action!="list_devices":
+        return {"status":"blocked"}
+    return dict(status="ok",demo=True,devices=_demo.list_devices())

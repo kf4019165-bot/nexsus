@@ -25,7 +25,7 @@ _OPS = {
     ast.Div: operator.truediv,
     ast.FloorDiv: operator.floordiv,
     ast.Mod: operator.mod,
-    ast.Pow: operator.pow,
+    ast.Pow: lambda x,y: math.pow(float(x),float(y)),
     ast.USub: operator.neg,
     ast.UAdd: operator.pos,
 }

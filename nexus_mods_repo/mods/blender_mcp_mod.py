@@ -74,45 +74,10 @@ def diagnose_and_repair_blender_call(error_msg: str, args: Dict[str, Any]) -> Di
     }
 
 
-def handle(action: str = "check_ready", args: Dict[str, Any] = None) -> Dict[str, Any]:
-    args = args or {}
-    st = check_blender_mcp_ready()
-    if action == "check_ready":
-        return st
-    if not st["ready"]:
-        return {
-            "ok": False,
-            "status": st["status"],
-            "error": st["message"],
-        }
-    if action == "scene_info":
-        blend_file = str(args.get("blend_file") or "").strip()
-        if blend_file and not os.path.exists(blend_file):
-            diag = diagnose_and_repair_blender_call("No such file", args)
-            return {"ok": False, "status": "error", "error": "Файл .blend не найден", "diagnosis": diag}
-        return {
-            "ok": True,
-            "status": st["status"],
-            "blender_bin": st["blender_bin"],
-            "blend_file": blend_file or "(пустая сцена)",
-            "note": "Готово к запуску в --background --python-expr" if st["blender_bin"] else "Через MCP-мост",
-        }
-    if action == "run_python":
-        script = str(args.get("script") or "").strip()
-        if not script:
-            return {"ok": False, "status": "error", "error": "Пустой bpy-скрипт"}
-        if "import bpy" not in script and "bpy." in script:
-            diag = diagnose_and_repair_blender_call("name 'bpy' is not defined", args)
-            script = diag["repaired_args"]["script"]
-        if st["blender_bin"]:
-            cmd = [st["blender_bin"], "--background", "--python-expr", script]
-            try:
-                proc = subprocess.run(cmd, capture_output=True, text=True, timeout=25)
-                if proc.returncode != 0:
-                    diag = diagnose_and_repair_blender_call(proc.stderr or proc.stdout, args)
-                    return {"ok": False, "status": "error", "stderr": proc.stderr[-800:], "diagnosis": diag}
-                return {"ok": True, "status": "ok", "stdout": proc.stdout[-1200:]}
-            except Exception as exc:
-                return {"ok": False, "status": "error", "error": str(exc)}
-        return {"ok": False, "status": "needs_deps", "error": "Нет локального Blender CLI для запуска"}
-    return {"ok": False, "status": "error", "error": f"Неизвестное действие Blender MCP: {action}"}
+
+META = dict(id="blender_check",title="Проверка 3D-редактора",description="Проверяет доступность установленного редактора.",allowed_actions=["check_ready"])
+
+def handle(action,payload):
+    if action!="check_ready":
+        return {"status":"blocked"}
+    return check_blender_mcp_ready()
